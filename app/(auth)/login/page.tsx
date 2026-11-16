@@ -86,7 +86,7 @@ export default function LoginPage() {
   };
 
   return (
-    <div className="bg-gray-50 px-6 py-12 lg:py-16">
+    <div className="bg-gray-50 px-6 py-6 lg:py-16">
       <div className="mx-auto w-full max-w-5xl">
         <button
           type="button"
@@ -98,15 +98,15 @@ export default function LoginPage() {
         </button>
 
         <div className="overflow-hidden rounded-3xl border border-gray-100 bg-white shadow-xl shadow-gray-200/60 lg:grid lg:grid-cols-[0.9fr_1.1fr]">
-          <section className="flex flex-col justify-between bg-gradient-to-br from-green-700 to-green-500 p-10 text-white lg:p-12">
+          <section className="flex flex-col justify-between bg-gradient-to-br from-green-700 to-green-500 p-6 text-white lg:p-12">
             <div>
               <Link href="/" className="text-3xl font-black tracking-tight">ComMatch</Link>
-              <h1 className="mt-16 text-4xl font-black">로그인</h1>
-              <p className="mt-4 max-w-sm text-lg leading-8 text-green-50">
+              <h1 className="mt-3 text-3xl font-black lg:mt-16 lg:text-4xl">로그인</h1>
+              <p className="mt-4 hidden max-w-sm text-lg leading-8 text-green-50 lg:block">
                 안전하고 편리하게 ComMatch를 이용하세요.
               </p>
             </div>
-            <p className="mt-16 text-sm leading-6 text-green-100">
+            <p className="mt-16 hidden text-sm leading-6 text-green-100 lg:block">
               이메일로 로그인하고 나에게 맞는 인연을 만나보세요.
             </p>
           </section>

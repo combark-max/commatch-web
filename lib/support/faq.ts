@@ -42,8 +42,8 @@ export const FAQ_ITEMS: FaqItem[] = [
   },
   {
     category: 'Premium',
-    question: 'Premium은 지금 가입할 수 있나요?',
-    answer: '현재 Premium 주요 기능은 무료로 제공 중입니다. 정식 이용권과 가격은 추후 안내할 예정이며, 현재 자동 결제는 없습니다.',
+    question: '기본 서비스와 Premium은 무료인가요?',
+    answer: '기본 서비스는 이용 기간 제한 없이 무료입니다. Premium 기능은 이용 권한이 있는 회원에게 현재 무료로 제공됩니다. Premium 유료화는 보류됐으며 시점은 확정되지 않았습니다. 향후 운영 정책 변경 시 사전에 안내합니다.',
   },
   {
     category: '계정',

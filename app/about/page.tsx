@@ -50,7 +50,7 @@ const serviceFeatures = [
   {
     title: '더 다양한 탐색을 위한 Premium 기능',
     description:
-      '고급 회원 검색, 추천 인원 확대 등 추가적인 탐색 기능을 Premium 영역에서 제공하고 있습니다. 현재 주요 Premium 기능은 무료로 제공되고 있습니다.',
+      '기본 서비스는 이용 기간 제한 없이 무료입니다. 고급 회원 검색, 추천 인원 확대 등 Premium 기능은 이용 권한이 있는 회원에게 무료로 제공하며, 유료화는 보류되었습니다.',
     icon: ShieldCheck,
   },
 ] as const;

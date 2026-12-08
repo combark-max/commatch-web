@@ -200,13 +200,13 @@ export default function PremiumPage() {
             <div>
               <div className="flex flex-wrap items-center gap-3">
                 <h1 className="text-3xl font-black tracking-tight text-gray-900 sm:text-4xl">Premium</h1>
-                <span className="rounded-full bg-green-50 px-3 py-1 text-xs font-bold text-green-700">무료 제공 중</span>
+                <span className="rounded-full bg-green-50 px-3 py-1 text-xs font-bold text-green-700">무료 운영 정책</span>
               </div>
               <p className="mt-2 text-lg font-bold text-green-700">더 많이 보고, 더 자세히 살펴보고, 나에게 온 인연을 놓치지 마세요.</p>
             </div>
           </div>
           <p className="mt-6 max-w-3xl text-sm leading-7 text-gray-600 sm:text-base">
-            AI Match 확대 추천과 상세 분석, 받은 반응 확인, 고급 검색, 우선 추천 노출을 Premium 혜택으로 이용할 수 있습니다.
+            AI Match 확대 추천과 상세 분석, 받은 반응 확인, 고급 검색, 우선 추천 노출을 Premium 혜택으로 제공합니다.
           </p>
           <div className="mt-6 rounded-2xl bg-gray-50 px-5 py-4" aria-live="polite">
             <p className="text-sm font-bold text-gray-900">{membershipStatus}</p>
@@ -222,7 +222,7 @@ export default function PremiumPage() {
         <section id="premium-benefits" className="scroll-mt-24" aria-labelledby="premium-benefits-heading">
           <div className="flex flex-wrap items-center justify-between gap-3">
             <h2 id="premium-benefits-heading" className="text-2xl font-bold text-gray-900">Premium 혜택</h2>
-            <span className="text-sm font-medium text-gray-500">회원별로 활성화된 Premium 혜택을 표시합니다.</span>
+            <span className="text-sm font-medium text-gray-500">회원별 권한과 이용 상태에 따라 혜택을 표시합니다.</span>
           </div>
           <div className="mt-5 grid gap-4 md:grid-cols-2 lg:grid-cols-3">
             {premiumBenefits.map((benefit) => {
@@ -273,11 +273,11 @@ export default function PremiumPage() {
                 <Ticket className="text-green-600" size={23} /> Premium 무료 제공
               </h2>
               <p className="mt-3 max-w-3xl text-sm leading-6 text-gray-600">
-                현재 활성화된 Premium 혜택은 무료 캠페인으로 제공되며 자동 결제가 발생하지 않습니다.
+                Premium 기능은 현재 무료로 제공되며, 유료화는 보류되었습니다. 향후 운영 정책 변경 시 사전에 안내합니다.
               </p>
               <p className="mt-1 text-sm font-medium text-gray-500">현재 자동 결제는 없습니다.</p>
             </div>
-            <span className="rounded-full bg-green-50 px-3 py-1 text-xs font-bold text-green-700">무료 제공 중</span>
+            <span className="rounded-full bg-green-50 px-3 py-1 text-xs font-bold text-green-700">유료화 보류</span>
           </div>
           <div className="mt-6">
             <a

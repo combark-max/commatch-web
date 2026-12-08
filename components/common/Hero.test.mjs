@@ -56,13 +56,13 @@ const findAll = (value, predicate, matches = []) => {
 
 const tree = loadedModule.exports.default();
 
-test('Hero presents the approved bright relationship message and current-use notice once', () => {
+test('Hero presents the approved bright relationship message and ongoing free base service once', () => {
   const text = collectText(tree);
 
   assert.match(text, /좋은 사람을, 더 가까이!/);
   assert.match(text, /진지한 만남이 좋은 인연이 됩니다\./);
   assert.match(text, /ComMatch는 가치관이 맞는 사람을 직접 찾아보고, 서로의 선택으로 인연을 이어가는 셀프매칭 서비스입니다\./);
-  assert.equal((text.match(/현재 무료 이용/g) ?? []).length, 1);
+  assert.equal((text.match(/기본 서비스 상시 무료/g) ?? []).length, 1);
   assert.doesNotMatch(text, /첫 회원 20명|남성 10명|여성 10명/);
 });
 

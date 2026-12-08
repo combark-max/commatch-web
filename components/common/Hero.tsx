@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import Link from 'next/link';
 
-const heroFacts = ['현재 무료 이용', '18문항 테스트', '6가지 관계 성향', '회원가입 없이 이용'] as const;
+const heroFacts = ['기본 서비스 상시 무료', '18문항 테스트', '6가지 관계 성향', '회원가입 없이 이용'] as const;
 
 const Hero = () => {
   return (

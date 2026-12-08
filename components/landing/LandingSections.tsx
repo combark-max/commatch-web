@@ -341,7 +341,7 @@ export function FinalSignupCta() {
             매칭테스트 먼저하기
           </Link>
         </div>
-        <p className="mt-3 text-sm font-bold text-[#6F625E]">현재 무료 이용</p>
+        <p className="mt-3 text-sm font-bold text-[#6F625E]">기본 서비스 상시 무료</p>
       </div>
     </section>
   );
